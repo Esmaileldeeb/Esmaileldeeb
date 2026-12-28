@@ -17,9 +17,6 @@ I build robots end to end: the frame, the circuit board, the firmware and the so
 | **Embedded** | ![C / C++](assets/badges/cpp.svg) ![ESP32](assets/badges/esp32.svg) ![Arduino](assets/badges/arduino.svg) ![Raspberry Pi](assets/badges/raspberry-pi.svg) |
 | **Software** | ![Python](assets/badges/python.svg) ![JavaScript / TypeScript](assets/badges/js-ts.svg) ![React](assets/badges/react.svg) ![Three.js](assets/badges/threejs.svg) ![PySide6](assets/badges/pyside6.svg) |
 | **Hardware** | ![KiCad](assets/badges/kicad.svg) ![EasyEDA](assets/badges/easyeda.svg) ![Fusion 360](assets/badges/fusion.svg) ![3D printing](assets/badges/3d-printing.svg) |
-| **Security** | ![Cybersecurity](assets/badges/cybersecurity.svg) |
-
-<!-- TODO: add the security tools you actually use to the Security row -->
 
 ### Featured projects
 
