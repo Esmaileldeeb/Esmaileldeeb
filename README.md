@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Esmail Eldeeb. Embedded Systems, Robotics, Cybersecurity." width="100%">
+  <img src="assets/banner.svg" alt="Esmail Eldeeb. Embedded Systems, Robotics." width="100%">
 </p>
 
-I'm Esmail Eldeeb (Som3a), a 4th-year Computer Science student at Pharos University in Alexandria, Egypt, and the founder and CEO of [Paradox Academy](https://paradoxacademy.org).
+I'm Esmail Eldeeb, a 4th-year Computer Science student at Pharos University in Alexandria, Egypt, and the founder and CEO of [Paradox Academy](https://paradoxacademy.org).
 I build robots end to end: the frame, the circuit board, the firmware and the software that drives it. I also coach student teams for robotics competitions, including FLL, RoboCup Junior, MATE ROV, RoboRAVE and Robofest.
 
 ### Currently building
