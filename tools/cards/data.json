@@ -1,0 +1,50 @@
+{
+ "login": "Esmaileldeeb",
+ "repos": [
+  {
+   "name": "portfolio",
+   "language": "HTML",
+   "pushed_at": "2026-12-28T00:51:35Z",
+   "languages": {
+    "HTML": 53707,
+    "JavaScript": 25897
+   }
+  },
+  {
+   "name": "paradox-kits",
+   "language": "CSS",
+   "pushed_at": "2026-12-28T00:51:36Z",
+   "languages": {
+    "CSS": 45962,
+    "JavaScript": 7918,
+    "HTML": 1734
+   }
+  },
+  {
+   "name": "esp32-robot-vacuum",
+   "language": "C++",
+   "pushed_at": "2026-12-28T01:10:37Z",
+   "languages": {
+    "C++": 77102,
+    "C": 38222,
+    "HTML": 37963,
+    "Python": 727
+   }
+  },
+  {
+   "name": "green-irrigation-pcb-simulator",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-28T01:17:46Z",
+   "languages": {
+    "JavaScript": 70175,
+    "HTML": 12592
+   }
+  },
+  {
+   "name": "Esmaileldeeb",
+   "language": null,
+   "pushed_at": "2026-12-28T01:21:57Z",
+   "languages": {}
+  }
+ ]
+}
