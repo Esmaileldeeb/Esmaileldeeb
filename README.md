@@ -70,6 +70,20 @@ I build robots end to end: the frame, the circuit board, the firmware and the so
 
 <sub>FarmBot, ROV and sensor board images are illustrations from my portfolio, not CAD files.</sub>
 
+### More from the last six months
+
+| Project | What it does | Built with |
+|:--|:--|:--|
+| **Deep Void ROV simulator** | A 3D pilot trainer for the MATE ROV 2027 tasks, with live scoring, power and tether readouts | JavaScript, runs in the browser |
+| **[Robot vacuum](https://esmaileldeeb.vercel.app/#work)** | Covers a room in zigzag lanes, avoids obstacles and is controlled from a phone over Wi-Fi | ESP32, L298N, C++ |
+| **[Green Irrigation analyzer](https://esmaileldeeb.vercel.app/#work)** | A handheld pH, turbidity and TDS meter, plus a browser simulator of its circuit board | ESP32, custom PCB |
+| **[Voice-controlled rover](https://esmaileldeeb.vercel.app/#work)** | A LiDAR and camera rover you drive by talking to a web page | Raspberry Pi 5, LD06, ESP32 |
+| **[EXOCARE](https://esmaileldeeb.vercel.app/#work)** | A powered rehabilitation arm support with muscle and force sensing | ESP32, EMG, React, FastAPI |
+| **8-bit CPU** | A MARIE-style processor with its own datapath, control signals and test programs | Logisim-evolution |
+| **NanoSonar** | A distance meter with a colour display and serial calibration | Arduino Nano, HC-SR04, ST7735 |
+
+<sub>Most of these are still in development, and their code isn't public yet.</sub>
+
 ### Contact
 
 [Portfolio](https://esmaileldeeb.vercel.app/) &nbsp;•&nbsp; [LinkedIn](https://www.linkedin.com/in/esmail-eldeeb-8996ab17a) &nbsp;•&nbsp; [esmail@paradoxacademy.org](mailto:esmail@paradoxacademy.org)
