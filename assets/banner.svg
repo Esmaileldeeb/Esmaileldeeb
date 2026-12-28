@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+<title id="t">Esmail Eldeeb</title><desc id="d">Embedded Systems, Robotics, Cybersecurity</desc>
+<defs>
+<pattern id="g" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#94a3b8" stroke-opacity=".09"/></pattern>
+<linearGradient id="f" x1="0" x2="1"><stop offset=".45" stop-color="#0b1120"/><stop offset="1" stop-color="#0b1120" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect width="1200" height="300" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+<rect width="1200" height="300" fill="#0b1120"/><rect width="1200" height="300" fill="url(#g)"/><rect width="1200" height="300" fill="url(#f)"/>
+<g fill="none" stroke="#22d3ee" stroke-width="2" stroke-opacity=".45" stroke-linejoin="round"><path d="M1200 60H1090L1060 90H960"/><path d="M1200 100H1120L1070 150H1010"/><path d="M1200 150H1130L1110 170H1060"/><path d="M1200 200H1100L1070 170"/><path d="M1200 240H1020L990 210H930"/><path d="M900 0V50L930 80V130"/><path d="M1000 0V40L1025 65"/><path d="M860 300V255L890 225"/><path d="M1080 300V270L1050 240"/></g>
+<g fill="#0b1120" stroke="#22d3ee" stroke-width="2"><circle cx="960" cy="90" r="4.5"/><circle cx="1010" cy="150" r="4.5"/><circle cx="1060" cy="170" r="4.5"/><circle cx="930" cy="210" r="4.5"/><circle cx="930" cy="130" r="4.5"/><circle cx="1025" cy="65" r="4.5"/><circle cx="890" cy="225" r="4.5"/></g>
+<rect x="64" y="92" width="5" height="116" rx="2.5" fill="#22d3ee"/>
+<text x="94" y="150" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="68" font-weight="700" fill="#f1f5f9" letter-spacing="-1">Esmail Eldeeb</text>
+<text x="97" y="200" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="27" fill="#a5b4c8">Embedded Systems <tspan fill="#22d3ee">•</tspan> Robotics <tspan fill="#22d3ee">•</tspan> Cybersecurity</text>
+</g></svg>
