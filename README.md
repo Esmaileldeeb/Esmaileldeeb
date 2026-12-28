@@ -21,6 +21,8 @@ I coach student teams for FLL, RoboCup Junior, MATE ROV, RoboRAVE and Robofest.
 
 <img src="cards/field.svg" alt="In the field: 2nd place at the IEEE Region 8 Humanitarian Hackathon 2026, 200+ students taught, 10+ competitions with student teams, 10 Paradox kits designed" width="100%">
 
+<img src="cards/contributions.svg" alt="Contributions in the last year" width="100%">
+
 <img src="cards/languages.svg" alt="Languages across my public repositories" width="49%"> <a href="https://github.com/Esmaileldeeb?tab=repositories"><img src="cards/recent.svg" alt="Recently pushed repositories" width="49%"></a>
 
 <img src="cards/footer.svg" alt="Eldeeb means 'the wolf' in Egyptian Arabic" width="100%">
